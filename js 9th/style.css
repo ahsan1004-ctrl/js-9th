@@ -1,0 +1,19 @@
+header{
+    background: rgb(58, 58, 132);
+
+}
+
+#out{
+    height: 80px;
+    overflow: auto;
+}
+
+main{
+    background-color: yellow;
+    height: calc( 100vh - 96px);
+}
+
+footer{
+
+    background: rgb(58, 58, 132);
+}

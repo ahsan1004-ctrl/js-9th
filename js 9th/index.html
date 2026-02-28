@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS 9th</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container">
+        <nav class="navbar navbar-expand-lg">
+          <div class="container-fluid">
+            <a class="navbar-brand text-light" href="#">Assignment</a>
+            <a class="navbar-brand text-light me-auto" href="#"
+              >Chapter # 78 - 81
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="bg-body-secondary">
+      <div class="container">
+        <div class="row text-center py-5">
+          <h3>Chapter # 78 - 81 | Browser Control | Popups</h3>
+          <hr />
+        </div>
+
+        <div class="row">
+          <div class="col-12 text-center">
+            <h1>Buttons</h1>
+            <div class="box border border-dark py-3 px-1 text-center">
+              <!-- Buttons without functions -->
+              <button class="btn btn-danger p-2 mb-2" onclick="whereWeAt()">Where We At</button>
+              <button class="btn btn-danger p-2 mb-2" onclick="goToGoogle()">Go to Google</button>
+              <button class="btn btn-danger p-2 mb-2" onclick="replace()">Replace URL</button>
+              <button class="btn btn-danger p-2 mb-2" onclick="popup()">Open Popup</button>
+              <button class="btn btn-danger p-2 mb-2" onclick="fillContent()">Fill content in Popup</button>
+              <button class="btn btn-danger p-2 mb-2" onclick="assignURL()">Assign URL to Popup</button>
+              <button class="btn btn-danger p-2 mb-2" onclick="closeP()">Close Popup</button>
+            </div>
+          </div>
+
+          <div class="col-12 mt-5 text-center">
+            <h1>Output</h1>
+            <div id="out" class="box border border-dark p-2 text-center"></div>
+            <button class="btn btn-light mt-1" onclick="clearOut()">
+              Clear Output
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container text-center">
+        <h5 class="p-2 text-light m-0">Powered By muhammadumairahmad.net</h5>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
